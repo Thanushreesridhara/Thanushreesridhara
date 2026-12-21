@@ -3,7 +3,7 @@
 # Thanushree Sridhara
 
 **AI security · LLM agents · evaluation**
-M.Sc. Computer & Systems Engineering · TU Ilmenau · Bochum, Germany
+**M.Sc. Computer & Systems Engineering · TU Ilmenau · Bochum, Germany**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thanushree-sridhara)
 [![Open to](https://img.shields.io/badge/Open_to-Thesis_·_Research_·_PhD-0A7B83?style=for-the-badge)](https://linkedin.com/in/thanushree-sridhara)
